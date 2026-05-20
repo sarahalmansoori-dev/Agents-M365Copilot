@@ -1,0 +1,38 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.19/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.19",
+    "version": "1.0.0",
+    "id": "00000000-0000-0000-0000-000000000000",
+    "developer": {
+        "name": "Microsoft 365 Copilot Samples",
+        "websiteUrl": "https://github.com/microsoftgraph/Agents-M365Copilot",
+        "privacyUrl": "https://github.com/microsoftgraph/Agents-M365Copilot",
+        "termsOfUseUrl": "https://github.com/microsoftgraph/Agents-M365Copilot"
+    },
+    "icons": {
+        "color": "color.png",
+        "outline": "outline.png"
+    },
+    "name": {
+        "short": "Agenda Management",
+        "full": "Agenda Management — committee meeting agent"
+    },
+    "description": {
+        "short": "End-to-end committee meeting agent for Microsoft 365 Copilot.",
+        "full": "Agenda Management runs the full committee meeting cycle inside Microsoft 365 Copilot: drafts agendas from prior minutes and open action items, assembles briefing books from SharePoint, checks attendance and quorum, captures decisions and motions, drafts minutes from transcripts, and tracks follow-ups until they close."
+    },
+    "accentColor": "#2F6FED",
+    "copilotAgents": {
+        "declarativeAgents": [
+            {
+                "id": "agendaManagement",
+                "file": "declarativeAgent.json"
+            }
+        ]
+    },
+    "permissions": [
+        "identity",
+        "messageTeamMembers"
+    ],
+    "validDomains": []
+}
