@@ -1,0 +1,65 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.7/schema.json",
+    "version": "v1.7",
+    "name": "Agenda Management",
+    "description": "Runs end-to-end committee meeting workflows: drafts agendas from open action items and prior minutes, assembles briefing books, tracks attendance and quorum, captures decisions and motions, produces minutes from transcripts, and follows up on action items until they close.",
+    "instructions": "$[file('instructions.txt')]",
+    "capabilities": [
+        {
+            "name": "OneDriveAndSharePoint"
+        },
+        {
+            "name": "Email"
+        },
+        {
+            "name": "Meetings"
+        },
+        {
+            "name": "People",
+            "include_related_content": true
+        },
+        {
+            "name": "TeamsMessages"
+        },
+        {
+            "name": "WebSearch"
+        },
+        {
+            "name": "CodeInterpreter"
+        }
+    ],
+    "conversation_starters": [
+        {
+            "title": "Draft next meeting agenda",
+            "text": "Draft the agenda for our next committee meeting. Carry forward open action items from the last minutes, group related topics, and propose time allocations."
+        },
+        {
+            "title": "Build the briefing book",
+            "text": "Assemble the briefing book for the upcoming meeting: pre-reads from SharePoint, status updates from owners, and a one-page summary per agenda item."
+        },
+        {
+            "title": "Check attendance and quorum",
+            "text": "Who has accepted, declined, or not responded for the next meeting? Flag any quorum risk and suggest proxies or reschedules."
+        },
+        {
+            "title": "Capture decisions and motions",
+            "text": "From this meeting's transcript, list every decision, motion, vote tally, and assigned action item with owner and due date."
+        },
+        {
+            "title": "Draft minutes from transcript",
+            "text": "Draft formal minutes from the meeting transcript using our standard template. Highlight decisions, action items, and dissenting views."
+        },
+        {
+            "title": "Track open action items",
+            "text": "Show all open action items across recent committee meetings, grouped by owner, with due dates and current status."
+        },
+        {
+            "title": "Send post-meeting follow-ups",
+            "text": "Draft personalized follow-up messages to each action-item owner with a clear ask, due date, and link to the relevant minute entry."
+        },
+        {
+            "title": "Find a meeting slot",
+            "text": "Find the earliest 90-minute slot in the next two weeks that works for all standing committee members."
+        }
+    ]
+}
